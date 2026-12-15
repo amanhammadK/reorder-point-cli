@@ -1,15 +1,27 @@
+# Python artifacts
 __pycache__/
 *.py[cod]
 *$py.class
-*.so
-.env
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+
+# Virtual environments
 .venv/
 venv/
-*.egg-info/
-dist/
-build/
-.DS_Store
-*.log
+env/
+
+# Testing & linting caches
 .pytest_cache/
-.mypy_cache/
 .ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
